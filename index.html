@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Pokédex Profissional</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Pok%C3%A9_Ball_icon.svg/512px-Pok%C3%A9_Ball_icon.svg.png" alt="Logo da Pokédex" class="logo">
+        <div class="search-wrapper">
+            <input type="search" id="search-input" placeholder="Pesquisar Pokémon..." autocomplete="off"/>
+            <div id="suggestions"></div>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Login</a></li>
+                <li><a href="#">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div id="visor" class="visor">
+            <h2 id="nome"></h2>
+            <p id="id-tipo" class="id-tipo"></p>
+            <div class="img-wrapper">
+                <img src="" alt="pokemon" id="imagem" />
+            </div>
+            <p id="descricao"></p>
+        </div>
+
+        <div id="botoes" class="botoes">
+            </div>
+    </div>
+
+    <footer>
+        &copy; 2025 Pokédex. Desenvolvido por Você.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
